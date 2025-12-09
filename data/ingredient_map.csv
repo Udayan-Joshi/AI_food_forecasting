@@ -1,0 +1,10 @@
+menu_item,ingredient,qty_per_unit
+veg_thali,rice_kg,0.18
+veg_thali,dal_kg,0.08
+veg_thali,veg_mix_kg,0.15
+nonveg_thali,rice_kg,0.20
+nonveg_thali,chicken_kg,0.15
+idli_sambar,idli_batter_kg,0.10
+idli_sambar,sambar_kg,0.08
+paneer_bowl,rice_kg,0.16
+paneer_bowl,paneer_kg,0.12
